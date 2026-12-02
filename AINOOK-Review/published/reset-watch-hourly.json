@@ -45,21 +45,6 @@
       "text": "Grok Bot 宣布已恢复周额度",
       "url": "https://x.com/bot/status/2119871982946971659",
       "source": "catalog-seed"
-    },
-    {
-      "id": "rw-codex-post-2117035794678546764",
-      "platform": "codex",
-      "platform_label": "Codex",
-      "person": "Tibo (@thsottiaux)",
-      "handle": "thsottiaux",
-      "kind": "banked_reset",
-      "state": "pending",
-      "announced_at": "2026-11-02T07:27:20+08:00",
-      "confirmed_at": null,
-      "expires_at": null,
-      "text": "第 28 天公布第二次重置卡",
-      "url": "https://x.com/thsottiaux/status/2117035794678546764",
-      "source": "catalog-seed"
     }
   ]
 }
