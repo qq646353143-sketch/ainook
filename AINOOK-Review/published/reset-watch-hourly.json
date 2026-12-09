@@ -30,21 +30,6 @@
       "text": "四类付费方案获一次完整重置",
       "url": "https://x.com/ClaudeDevs/status/2120275296637321476",
       "source": "catalog-seed"
-    },
-    {
-      "id": "rw-grok-post-2119871982946971659",
-      "platform": "grok",
-      "platform_label": "Grok",
-      "person": "Grok Bot (@bot)",
-      "handle": "bot",
-      "kind": "general_reset",
-      "state": "confirmed",
-      "announced_at": "2026-11-10T03:17:20+08:00",
-      "confirmed_at": "2026-11-10T03:17:20+08:00",
-      "expires_at": null,
-      "text": "Grok Bot 宣布已恢复周额度",
-      "url": "https://x.com/bot/status/2119871982946971659",
-      "source": "catalog-seed"
     }
   ]
 }
