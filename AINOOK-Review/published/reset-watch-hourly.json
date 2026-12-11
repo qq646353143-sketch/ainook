@@ -15,21 +15,6 @@
       "text": "Codex 重置卡已激活，预计陆续到账",
       "url": "https://x.com/thsottiaux/status/2120999993079451919",
       "source": "catalog-seed+semantic"
-    },
-    {
-      "id": "rw-claude-post-2120275296637321476",
-      "platform": "claude",
-      "platform_label": "Claude",
-      "person": "ClaudeDevs",
-      "handle": "ClaudeDevs",
-      "kind": "banked_reset",
-      "state": "confirmed",
-      "announced_at": "2026-11-11T05:59:58+08:00",
-      "confirmed_at": "2026-11-11T05:59:58+08:00",
-      "expires_at": "2026-12-10T14:00:00-08:00",
-      "text": "四类付费方案获一次完整重置",
-      "url": "https://x.com/ClaudeDevs/status/2120275296637321476",
-      "source": "catalog-seed"
     }
   ]
 }
