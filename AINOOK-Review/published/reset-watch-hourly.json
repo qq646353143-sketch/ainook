@@ -1,20 +1,4 @@
 {
   "timezone": "Asia/Shanghai",
-  "events": [
-    {
-      "id": "rw-codex-post-2120999993079451919",
-      "platform": "codex",
-      "platform_label": "Codex",
-      "person": "Tibo (@thsottiaux)",
-      "handle": "thsottiaux",
-      "kind": "banked_reset",
-      "state": "confirmed",
-      "announced_at": "2026-11-13T05:59:39+08:00",
-      "confirmed_at": "2026-11-13T05:59:39+08:00",
-      "expires_at": null,
-      "text": "Codex 重置卡已激活，预计陆续到账",
-      "url": "https://x.com/thsottiaux/status/2120999993079451919",
-      "source": "catalog-seed+semantic"
-    }
-  ]
+  "events": []
 }
